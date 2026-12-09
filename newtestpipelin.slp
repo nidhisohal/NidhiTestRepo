@@ -150,7 +150,7 @@
                                     {
                                         "expression": {
                                             "expression": false,
-                                            "value": "\"Hello\""
+                                            "value": "\"Hello and Bye\""
                                         },
                                         "targetPath": {
                                             "value": "$msg"
